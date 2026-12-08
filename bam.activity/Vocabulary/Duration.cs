@@ -1,5 +1,4 @@
 ﻿using Bam.Activity.Vocabulary.Converters;
-using Microsoft.CodeAnalysis.CSharp.Syntax;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
